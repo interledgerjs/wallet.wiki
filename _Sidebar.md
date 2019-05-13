@@ -1,4 +1,4 @@
-1. Getting Started
+1. [Getting Started](https://github.com/interledgerjs/wallet/wiki/Getting-Started)
 
 2. Users
 
