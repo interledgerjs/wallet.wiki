@@ -5,7 +5,7 @@ ___
 ___
 
 # POST users  
-Creates a new user with user role privilages. Passwords will be hashed in the database. Users are assigned IDs on creation.
+Creates a new user with user role privileges. Passwords will be hashed in the database. Users are assigned IDs on creation.
 
 ## Restrictions 
 - Usernames must be unique

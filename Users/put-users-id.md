@@ -1,14 +1,15 @@
 ___
 ||||||||
 |-|-|-|-|-|-|-
-*put* | /users/:id | User | Update a user specified by id. User must the user to whom the token was issued | At least one or any combination of { userName, pssword } | { id, userName, dateCreated }
+*put* | /users/:id | User | Update a user specified by id. User must the user to whom the token was issued | At least one or any combination of { userName, pssword, deletedAt } | { id, userName, dateCreated }
 ___
 
 # PUT users/:id  
 Update a user specified by id.
 
 ## Restrictions 
-- Users can only manipulate data for their own ID, unless they have the admin user role.
+- Only the admin role can un-delete a user by setting the `deleteAt` field to `false`.
+- Users can only manipulate data for their own ID , unless they have the admin user role.
 - The id parameter must be numeric.
 - At least one parameter is required.
 
@@ -17,6 +18,7 @@ Update a user specified by id.
 |-|-
 Request formats | JSON
 Requires authentication? | Yes
+DeletedAt | Boolean
 
 ## Fields  
 
@@ -24,6 +26,7 @@ Name | Required | Description | Default Value | Example
 |-|-|-|-|-
 userName | optional | The created user's username |  | `"SteveRogers1918"` |
 pssword | optional | The password that will be used to authenticate the user |  | `"bucky4ever"` |
+deletedAt | optional | Un-deletes the user. This requires the admin role. |  | `false` |
 
 ## Example Request
 If you wanted to update the username and password simultaneously:
