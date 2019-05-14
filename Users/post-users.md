@@ -25,13 +25,24 @@ userName | required| The created user's username |  | `"SteveRogers1918"` |
 pssword | required| The password that will be used to authenticate the user |  | `"bucky4ever"` |
 
 ## Example Request
-`curl -H "Content-Type: application/json" -d '{"userName" : "SteveRogers1918","pssword" : "bucky4ever"}'  --url 'http://localhost:3000/users'`
+```
+curl -X POST \
+  http://localhost:3000/users \
+  -H 'Content-Type: application/json' \
+  -H 'Host: localhost:3000' \
+  -d '{
+    "userName": "SteveRogers1920",
+    "pssword": "bucky4ever"
+}'
+```
 
 ## Example Response
 After you post succesfully you should get back the created user's information like this:  
 
-`{
+```
+{
     "id": 2,
     "userName": "SteveRogers1918",
     "dateCreated": "2019-05-14T10:01:56.000Z"
-}`
+}
+```
