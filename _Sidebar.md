@@ -5,3 +5,5 @@
 3. Accounts
 
 4. Transactions
+
+[Index](https://github.com/interledgerjs/wallet/wiki/Index)
