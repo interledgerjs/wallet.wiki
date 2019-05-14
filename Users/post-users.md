@@ -31,7 +31,7 @@ curl -X POST \
   -H 'Content-Type: application/json' \
   -H 'Host: localhost:3000' \
   -d '{
-    "userName": "SteveRogers1920",
+    "userName": "SteveRogers1918",
     "pssword": "bucky4ever"
 }'
 ```
