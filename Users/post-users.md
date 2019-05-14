@@ -1,6 +1,7 @@
 ___
 *post* | /users | None | Create new user with User privileges | { userName, pssword } | { id, userName, dateCreated }
 ___
+
 # POST users  
 Creates a new user with user role privilages. Passwords will be hashed in the database. Users are assigned IDs on creation.
 
