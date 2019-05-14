@@ -9,6 +9,7 @@ Method | Path | Token Type | Description | Expected Body Input | Expected Output
 *put* | /accounts/:id | User | Update an account specified by id | { name } | { id, name, owner, deletedAt, lastUpdated, balance }
 *delete* | /accounts/:id | User | Soft delete an account specified by id | None | { id, name, owner, deletedAt, lastUpdated, balance }
 
+# POST 
 
 # Admins
 Admins have additional functionality or unique endpoints available to them.
