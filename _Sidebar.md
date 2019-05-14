@@ -4,6 +4,7 @@
    - [Creating users](https://github.com/interledgerjs/wallet/wiki/post-users)
     - [Retrieve all users](https://github.com/interledgerjs/wallet/wiki/get-users)
    - [Retrieve a single user](https://github.com/interledgerjs/wallet/wiki/get-users-id)
+   - [Update a user](https://github.com/interledgerjs/wallet/wiki/post-users-id)
 
 3. [Accounts](https://github.com/interledgerjs/wallet/wiki/Accounts)
 

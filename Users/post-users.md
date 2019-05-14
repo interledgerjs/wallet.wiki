@@ -17,7 +17,7 @@ Creates a new user with user role privilages. Passwords will be hashed in the da
 Request formats | JSON
 Requires authentication? | No
 
-## Parameters  
+## Fields
 
 Name | Required | Description | Default Value | Example
 |-|-|-|-|-
