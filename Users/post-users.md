@@ -17,7 +17,7 @@ Requires authentication? | No
 ## Parameters  
 
 Name | Required | Description | Default Value | Example
-|-|-|-|-|-|-
+|-|-|-|-|-
 userName | required| The created user's username |  | `"SteveRogers1918"` |
 pssword | required| The password that will be used to authenticate the user |  | `"bucky4ever"` |
 
