@@ -1,4 +1,6 @@
 ___
+||||||||
+|-|-|-|-|-|-|-
 *post* | /users | None | Create new user with User privileges | { userName, pssword } | { id, userName, dateCreated }
 ___
 
