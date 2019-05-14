@@ -1,9 +1,11 @@
 1. [Getting Started](https://github.com/interledgerjs/wallet/wiki/Getting-Started)
 
 2. [Users](https://github.com/interledgerjs/wallet/wiki/Users)
+   - [post users](https://github.com/interledgerjs/wallet/wiki/post-users)
 
 3. [Accounts](https://github.com/interledgerjs/wallet/wiki/Accounts)
 
 4. [Transactions](https://github.com/interledgerjs/wallet/wiki/Transactions)
 
+___
 [Index](https://github.com/interledgerjs/wallet/wiki/Index)
