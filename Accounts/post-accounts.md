@@ -13,8 +13,8 @@ Creates a new account with a name, and links it to the owner using the user's ID
 - Only an existing user can be the owner of a newly created account
 
 ## Resource Information
-||||
-|-|-|-|-
+|||
+|-|-
 Request formats | JSON
 Requires authentication? | Yes
 owner | integer only
