@@ -9,6 +9,7 @@
    - [Delete a user](https://github.com/interledgerjs/wallet/wiki/delete-users-id)
 
 3. [Accounts](https://github.com/interledgerjs/wallet/wiki/Accounts)
+   - [Creating an account](https://github.com/interledgerjs/wallet/wiki/post-accounts)
 
 4. [Transactions](https://github.com/interledgerjs/wallet/wiki/Transactions)
 
