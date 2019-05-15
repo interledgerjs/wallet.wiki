@@ -13,6 +13,7 @@ Additionally see [GET /accounts/?owner=[owner]](https://github.com/interledgerjs
 ## Restrictions 
 - Users can only access accounts belonging to them, unless they have the admin user role.
 - The id parameter must be numeric.
+- Does not retrieve deleted accounts.
 
 ## Resource Information
 |||
