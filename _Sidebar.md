@@ -11,6 +11,8 @@
 3. [Accounts](https://github.com/interledgerjs/wallet/wiki/Accounts)
    - [Creating an account](https://github.com/interledgerjs/wallet/wiki/post-accounts)
    - [Retrieve all accounts](https://github.com/interledgerjs/wallet/wiki/get-accounts)
+   - [Retrieve account by id](https://github.com/interledgerjs/wallet/wiki/get-accounts-id)
+   - [Retrieve accounts tied to an owner](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner)
 
 4. [Transactions](https://github.com/interledgerjs/wallet/wiki/Transactions)
 
