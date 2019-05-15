@@ -8,3 +8,6 @@
 
 # Accounts
 - [post accounts](https://github.com/interledgerjs/wallet/wiki/post-accounts)
+- [get accounts](https://github.com/interledgerjs/wallet/wiki/get-accounts)
+- [get accounts/:id](https://github.com/interledgerjs/wallet/wiki/get-accounts-id)
+- [get /accounts/?owner=[owner]](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner)
