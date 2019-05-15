@@ -11,7 +11,7 @@ To restore a user, an admin can use the [PUT user/:id](https://github.com/interl
 
 ## Restrictions 
 - Users can only manipulate data for their own ID , unless they have the admin user role.
-- Cannot restore a user.
+- Cannot restore a user. 
 
 ## Resource Information
 |||

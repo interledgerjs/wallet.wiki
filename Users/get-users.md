@@ -12,6 +12,7 @@ See [GET users/:id](https://github.com/interledgerjs/wallet/wiki/get-users-id) f
 
 ## Restrictions 
 - Deleted users are ignored.
+- Can only be used by the admin role
 
 ## Resource Information
 |||

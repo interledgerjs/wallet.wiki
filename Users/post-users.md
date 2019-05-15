@@ -46,3 +46,12 @@ After you post succesfully you should get back the created user's information li
     "dateCreated": "2019-05-14T10:01:56.000Z"
 }
 ```
+
+___
+||||||||
+|-|-|-|-|-|-|-
+*post* | /admin | Admin | Create new user with Admin privileges | { userName, pssword } | { id, userName, role, dateCreated, deletedAt }
+___
+
+# POST admin
+Creates a new user with admin role privileges. Passwords will be hashed in the database. Users are assigned IDs on creation.
