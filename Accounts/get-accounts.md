@@ -9,7 +9,7 @@ Returns all existing accounts in the database as an array of objects.
 Currently no pagination exists for this feature.  
 
 See [GET accounts/:id](https://github.com/interledgerjs/wallet/wiki/get-accounts-id) for returning a single account by its id.  
-Additionally see [GET /accounts/?owner=[owner]](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner) to return accounts belonging to a specific owner
+Additionally see [GET /accounts/?owner=[owner]](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner) to return accounts belonging to a specific owner.
 
 ## Restrictions 
 - Deleted accounts are ignored
