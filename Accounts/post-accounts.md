@@ -9,12 +9,12 @@ Creates a new account with a name, and links it to the owner using the user's ID
 
 ## Restrictions 
 - Balance of the account defaults to 0.
-- The owner field must be a string
+- The owner field must be an integer
 - Only an existing user can be the owner of a newly created account
 
 ## Resource Information
-|||
-|-|-|-
+||||
+|-|-|-|-
 Request formats | JSON
 Requires authentication? | Yes
 owner | integer only
