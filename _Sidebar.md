@@ -2,7 +2,8 @@
 
 2. [Users](https://github.com/interledgerjs/wallet/wiki/Users)
    - [Creating users](https://github.com/interledgerjs/wallet/wiki/post-users)
-    - [Retrieve all users](https://github.com/interledgerjs/wallet/wiki/get-users)
+   - [Creating admins](https://github.com/interledgerjs/wallet/wiki/post-admin)
+   - [Retrieve all users](https://github.com/interledgerjs/wallet/wiki/get-users)
    - [Retrieve a single user](https://github.com/interledgerjs/wallet/wiki/get-users-id)
    - [Update a user](https://github.com/interledgerjs/wallet/wiki/put-users-id)
    - [Delete a user](https://github.com/interledgerjs/wallet/wiki/delete-users-id)

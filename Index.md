@@ -1,5 +1,6 @@
 # Users
 - [post users](https://github.com/interledgerjs/wallet/wiki/post-users)
+- [post admin](https://github.com/interledgerjs/wallet/wiki/post-admin)
 - [get users](https://github.com/interledgerjs/wallet/wiki/get-users)
 - [get users/:id](https://github.com/interledgerjs/wallet/wiki/get-users-id)
 - [post users/:id](https://github.com/interledgerjs/wallet/wiki/put-users-id)
