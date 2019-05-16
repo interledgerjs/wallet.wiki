@@ -13,6 +13,8 @@
    - [Retrieve all accounts](https://github.com/interledgerjs/wallet/wiki/get-accounts)
    - [Retrieve all accounts tied to an owner](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner)
    - [Retrieve account by id](https://github.com/interledgerjs/wallet/wiki/get-accounts-id)
+   - [Update an account](https://github.com/interledgerjs/wallet/wiki/put-accounts-id)
+   - [Delete an account](https://github.com/interledgerjs/wallet/wiki/delete-accounts)
    
 
 4. [Transactions](https://github.com/interledgerjs/wallet/wiki/Transactions)

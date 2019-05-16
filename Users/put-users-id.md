@@ -8,11 +8,11 @@ ___
 Update a user specified by id.
 
 ## Restrictions 
-- Only the admin role can un-delete a user by setting the `deleteAt` field to `false`.
 - Users can only manipulate data for their own ID , unless they have the admin user role.
 - The id parameter must be numeric.
 - At least one parameter is required.
-
+- Only the admin role can un-delete a user by setting the `deleteAt` field to `false`.
+- Only the admin role can change a user's role via the `role` field.
 ## Resource Information
 |||
 |-|-
@@ -22,11 +22,12 @@ DeletedAt | Boolean
 
 ## Fields  
 
-Name | Required | Description | Default Value | Example
+Name | Required | Description | Role | Example
 |-|-|-|-|-
-userName | optional | The created user's username |  | `"SteveRogers1918"` |
-pssword | optional | The password that will be used to authenticate the user |  | `"bucky4ever"` |
-deletedAt | optional | Un-deletes the user. This requires the admin role. |  | `false` |
+userName | optional | The created user's username | user | `"SteveRogers1918"` |
+pssword | optional | The password that will be used to authenticate the user | user | `"bucky4ever"` |
+deletedAt | optional | Un-deletes the user. | admin | `true` or `false` |
+role | optional | Changes the user role. | admin | `user` or `admin` |
 
 ## Example Request
 If you wanted to update the username and password simultaneously:

@@ -11,3 +11,5 @@
 - [get accounts](https://github.com/interledgerjs/wallet/wiki/get-accounts)
 - [get accounts/:id](https://github.com/interledgerjs/wallet/wiki/get-accounts-id)
 - [get /accounts/?owner=[owner]](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner)
+- [post /accounts/:id](https://github.com/interledgerjs/wallet/wiki/put-accounts-id)
+- [delete /accounts/:id](https://github.com/interledgerjs/wallet/wiki/delete-accounts)

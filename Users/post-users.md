@@ -19,10 +19,10 @@ Requires authentication? | No
 
 ## Fields
 
-Name | Required | Description | Default Value | Example
+Name | Required | Description | Role | Example
 |-|-|-|-|-
-userName | required| The created user's username |  | `"SteveRogers1918"` |
-pssword | required| The password that will be used to authenticate the user |  | `"bucky4ever"` |
+userName | required| The created user's username | user | `"SteveRogers1918"` |
+pssword | required| The password that will be used to authenticate the user | user | `"bucky4ever"` |
 
 ## Example Request
 ```
