@@ -38,7 +38,7 @@ curl -X PUT \
 ```
 
 ## Example Response
-The updated user is returned as an object like this, note the lack of password field even if the password was updated:  
+The updated account is returned as an object like this:  
 
 ```
 {
