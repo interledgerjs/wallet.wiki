@@ -13,6 +13,7 @@ Update a user specified by id.
 - At least one parameter is required.
 - Only the admin role can un-delete a user by setting the `deleteAt` field to `false`.
 - Only the admin role can change a user's role via the `role` field.
+
 ## Resource Information
 |||
 |-|-
@@ -29,8 +30,8 @@ pssword | optional | The password that will be used to authenticate the user | u
 deletedAt | optional | Un-deletes the user. | admin | `true` or `false` |
 role | optional | Changes the user role. | admin | `user` or `admin` |
 
-## Example Request
-If you wanted to update the username and password simultaneously:
+## Example User Request
+If you're a user and wanted to update the username and password simultaneously:
 ```
 curl -X PUT \
   http://localhost:3000/users/10 \
@@ -48,8 +49,34 @@ The updated user is returned as an object like this, note the lack of password f
 
 ```
 {
-    "id": 10,
+    "id": 9,
     "userName": "PeterParkour",
+    "dateCreated": "2019-05-16T09:39:19.000Z"
+}
+```
+
+## Example Admin Request
+If you're an admin and wanted to update the user's `role`, `userName` and un-delete them:
+
+```
+curl -X PUT \
+  http://localhost:3000/users/9 \
+  -H 'Authorization: Bearer 123testtoken' \
+  -H 'Content-Type: application/json' \
+  -H 'Host: localhost:3000' \
+  -d '{
+    "userName": "spiderperson",
+    "role": "admin",
+    "deletedAt": false
+}'
+```
+
+## Example Response
+Note the `role` and `deleteAt` fields that are returned for admins:
+```
+{
+    "id": 9,
+    "userName": "spiderperson",
     "role": "user",
     "dateCreated": "2019-05-14T10:01:56.000Z",
     "deletedAt": null
