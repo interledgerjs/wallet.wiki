@@ -30,6 +30,9 @@ curl -X GET \
   -H 'Host: localhost:3000'
 ```
 
+## Parameters
+`owner` can be added as a parameter to get all accounts owner by a specific user's id. For specifics see [get /accounts/?owner=[owner]](https://github.com/interledgerjs/wallet/wiki/get-accounts-owner)
+
 ## Example Response
 Accounts are returned as an array of objects like this:  
 
