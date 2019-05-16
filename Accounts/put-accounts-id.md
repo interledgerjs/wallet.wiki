@@ -23,7 +23,7 @@ name | string |
 
 Name | Required | Description | Role | Example
 |-|-|-|-|-
-name | optional | The account's new name | user | `"mySavingsAccount"` |
+name | required | The account's new name | user | `"mySavingsAccount"` |
 
 ## Example Request
 ```
