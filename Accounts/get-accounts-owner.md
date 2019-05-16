@@ -21,7 +21,7 @@ Additionally see [get accounts/:id](https://github.com/interledgerjs/wallet/wiki
 |-|-|
 | Response formats | JSON |
 | Requires authentication? | Yes |
-| owner | integer
+| owner | integer |
 
 ## Parameters
 
