@@ -18,10 +18,10 @@ Additionally see [get accounts/:id](https://github.com/interledgerjs/wallet/wiki
 
 ## Resource Information
 |||
-|-|-|-
-Response formats | JSON
-Requires authentication? | Yes
-owner | integer
+|-|-|
+| Response formats | JSON |
+| Requires authentication? | Yes |
+| owner | integer
 
 ## Parameters
 
