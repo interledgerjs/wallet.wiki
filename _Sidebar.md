@@ -18,6 +18,7 @@
    
 
 4. [Transactions](https://github.com/interledgerjs/wallet/wiki/Transactions)
+   - [Creating transactions](https://github.com/interledgerjs/wallet/wiki/post-transactions) 
 
 ___
 [Index](https://github.com/interledgerjs/wallet/wiki/Index)
