@@ -16,3 +16,6 @@
 
 # Transactions
 - [post transactions](https://github.com/interledgerjs/wallet/wiki/post-transactions)
+- [get transactions](https://github.com/interledgerjs/wallet/wiki/get-transactions)
+- [GET /transactions/?account=[account]](https://github.com/interledgerjs/wallet/wiki/get-transactions-account)
+- [GET transactions/:id](https://github.com/interledgerjs/wallet/wiki/get-transactions-id)

@@ -19,6 +19,9 @@
 
 4. [Transactions](https://github.com/interledgerjs/wallet/wiki/Transactions)
    - [Creating transactions](https://github.com/interledgerjs/wallet/wiki/post-transactions) 
+   - [Retrieve all transactions](https://github.com/interledgerjs/wallet/wiki/get-transactions)
+   - [Retrieve transactions tied to an account](https://github.com/interledgerjs/wallet/wiki/get-transactions-account)
+   - [Retrieve a transaction by id](https://github.com/interledgerjs/wallet/wiki/get-transactions-id)
 
 ___
 [Index](https://github.com/interledgerjs/wallet/wiki/Index)
