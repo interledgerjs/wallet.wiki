@@ -1,4 +1,4 @@
-1. [Getting Started](https://github.com/interledgerjs/wallet/wiki/Getting-Started)
+1. [Getting Started](https://github.com/interledgerjs/wallet/wiki/General-Information)
 
 2. [Users](https://github.com/interledgerjs/wallet/wiki/Users)
    - [Creating users](https://github.com/interledgerjs/wallet/wiki/post-users)
