@@ -21,4 +21,12 @@ nodejs, typscript, docker, docker-compose, mysql.
 
 # Knex Guide
 
-## To run locally:
+Two KNEX configurations are available. They only differ in database seeds. Schemas and connection parameters are identical between the two configurations.
+
+## Development Configuration
+
+This configuration seeds the database with example users, accounts, and transactions, as well as the initial Admin user and equity account entries. It is the default when running tests or an instance of the app locally. It can be switched to the production configuration by changing the value of NODE_ENV in *.env* to *production*.
+
+## Production Configuration
+
+This configuration seeds the database with only the initial Admin user and equity account entries. It is the default when running continuous integration tests or building a docker image. It can be switched to the development configuration by changing the value of NODE_ENV in the respective *yaml* files to *development*.
