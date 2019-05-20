@@ -8,7 +8,7 @@ nodejs, typscript, docker, docker-compose, mysql.
 1. Configure the environmental variables in *docker-compose.yml*.
 1. Run *npm run docker-run*. 
 1. API requests can be sent to *0.0.0.0:3000*. 
-1. To get the first admin token, login in at *0.0.0.0:3000/post/token* with the following JSON { "userName": "admin", "pssword": "admin" }. 
+1. To get the first admin token, send a POST request to *0.0.0.0:3000/token* with the following JSON { "userName": "admin", "pssword": "admin" }. 
 
 ## To run locally:
 
@@ -17,7 +17,11 @@ nodejs, typscript, docker, docker-compose, mysql.
 1. Run *npm install*.
 1. Run *npm run watch-node*. 
 1. API requests can be sent to *127.0.0.1:3000*. 
-1. To get the first admin token, login in at *127.0.0.1:3000/post/token* with the following JSON { "userName": "admin", "pssword": "admin" }. 
+1. To get the first admin token, send a POST request to *127.0.0.1:3000/token* with the following JSON { "userName": "admin", "pssword": "admin" }. 
+
+# User Authorisation
+
+HTTP requests are authorised via bearer tokens. After a token has been obtained through a POST request to the /token path, it has to be included as a bearer token in the headers of subsequent requests. For examples of how to do this via CURL requests, refer to the sections on sending requests to specific routes.
 
 # Knex Guide
 
