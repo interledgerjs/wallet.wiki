@@ -18,3 +18,7 @@ nodejs, typscript, docker, docker-compose, mysql.
 1. Run *npm run watch-node*. 
 1. API requests can be sent to *127.0.0.1:3000*. 
 1. To get the first admin token, login in at *127.0.0.1:3000/post/token* with the following JSON { "userName": "admin", "pssword": "admin" }. 
+
+# Knex Guide
+
+## To run locally:
